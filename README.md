@@ -1,29 +1,31 @@
 <p align="center"><img src="assets/icon.svg" width="96" height="96" alt="uDesign icon"></p>
 <h1 align="center">uDesign</h1>
-<p align="center">A game interface editor that exports to Godot 4.</p>
+<p align="center">Design a game’s world, maps, quests, and screens in one place, then export to Godot 4.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Editor"></p>
+<p align="center"><img src="assets/screen-1.png" width="820" alt="uDesign home page"></p>
 
-**[Live demo](https://udesign-omega.vercel.app)**
+**[Open uDesign](https://udesign-omega.vercel.app)**
 
 [Watch the promo video](assets/promo.mp4)
 
 ## Features
 
-- HUD and menu canvas with layers, snapping and undo
-- Bars, minimap, inventory, dialogue, buttons and joystick
-- Previews for 16:9, 21:9, 4:3 and phones
-- Play mode with keyboard and gamepad
-- Checks for text size, contrast and touch targets
+- Cards for places, characters, items, skills, and events, opened side by side
+- A world graph with one-click tidy
+- Nested maps: zoom into a pin to enter the map inside it
+- Quests with conditions and a try mode
+- A wiki that fills itself in from your cards
+- HUD and menu canvas for 16:9, 21:9, 4:3, and phones, with play mode
+- Runs on your computer: no server, no account, works offline
 
 ## Screens
 
 <p align="center">
-<img src="assets/screen-2.png" width="410" alt="Play mode">
+<img src="assets/screen-2.png" width="410" alt="World graph">
 </p>
 
 <p align="center">
-<img src="assets/screen-3.png" width="250" alt="On a phone">
+<img src="assets/screen-3.png" width="250" alt="Wiki on a phone">
 </p>
 
 | | | |
